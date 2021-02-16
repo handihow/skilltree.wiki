@@ -1,0 +1,1 @@
+![HandiHow logo](https://handihow.com/wp-content/uploads/2020/03/Zwart-logo-met-goud.png)
