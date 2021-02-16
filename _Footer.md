@@ -1,1 +1,1 @@
-![HandiHow logo](https://handihow.com/wp-content/uploads/2020/03/Zwart-logo-met-goud.png)
+![SkillTree application](https://handihow.com/wp-content/uploads/2020/11/Girl-bed-laptop-Skilltree-1536x629.png)
