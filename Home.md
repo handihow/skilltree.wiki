@@ -1,1 +1,1 @@
-Welcome to the skilltree wiki!
+Welcome to SkillTree Wiki pages.
