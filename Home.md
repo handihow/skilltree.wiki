@@ -2,3 +2,5 @@ Welcome to SkillTree Wiki pages.
 You can find information here about how to use the SkillTree application. Click on the topic you want to know more about.
 
 [How to use the Drag n Drop Editor?](https://github.com/handihow/skilltree/wiki/Drag-and-Drop-Editor)
+
+Can't find what you're looking for? You found a bug? Open a support ticket on [this link](https://github.com/handihow/skilltree/issues) on Github. We will answer your question or work on fixing the bug as soon as possible! 
