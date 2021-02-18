@@ -3,6 +3,8 @@ You can find information here about how to use the SkillTree application. Click 
 
 [How to use the Drag n Drop Editor?](https://github.com/handihow/skilltree/wiki/Drag-and-Drop-Editor)
 
+[Managing skills](https://github.com/handihow/skilltree/wiki/Managing-skills)
+
 Can't find what you're looking for? You found a bug? Open a support ticket on [this link](https://github.com/handihow/skilltree/issues) on Github. We will answer your question or work on fixing the bug as soon as possible! 
 
 Do you want to get in touch with the company behind SkillTree? Feel free to drop an email to **office@handihow.com**.
