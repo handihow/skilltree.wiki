@@ -7,3 +7,7 @@ Quizzes in the SkillTree application provide a decent range of question types. W
 ## How can I analyse results?
 
 You can scroll through submissions one by one and give feedback. For each question you will have visual summary.  Last, you have a table which summarizes all the feedback you have provided. Nice to download the results for all students at once!
+
+## Adding a quiz to a skill
+
+Adding a quiz to a skill is done when editing a skill. It's basically the same as adding a different link to a skill. Inside skills you have the ability to add all kinds of links (YouTube, documents, hyperlinks). What SkillTree does, is add the link to your Quiz to the skill and then make that available as a button on your skill, so people can easily navigate to the quiz.
