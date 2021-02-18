@@ -3,6 +3,8 @@
 
 [Managing compositions](https://github.com/handihow/skilltree/wiki/Managing-your-SkillTree-compositions)
 
+[Managing quizzes](https://github.com/handihow/skilltree/wiki/Managing-Quizzes)
+
 [Managing skills](https://github.com/handihow/skilltree/wiki/Managing-skills)
 
 [Motivation for creating SkillTrees](https://github.com/handihow/skilltree/wiki/Motivation-for-creating-SkillTrees)
