@@ -1,6 +1,8 @@
 
 [Drag n Drop Editor](https://github.com/handihow/skilltree/wiki/Drag-and-Drop-Editor)
 
+[Managing compositions](https://github.com/handihow/skilltree/wiki/Managing-your-SkillTree-compositions)
+
 [Managing skills](https://github.com/handihow/skilltree/wiki/Managing-skills)
 
 [Motivation for creating SkillTrees](https://github.com/handihow/skilltree/wiki/Motivation-for-creating-SkillTrees)
